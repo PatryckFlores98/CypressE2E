@@ -1,0 +1,16 @@
+{
+  "name": "serverest-cypress-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress E2E (Frontend) + API tests for ServeRest",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test:ui": "cypress run --spec 'cypress/e2e/ui/**/*.cy.js'",
+    "test:api": "cypress run --spec 'cypress/e2e/api/**/*.cy.js'"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.0.0",
+    "cypress": "^13.13.0"
+  }
+}
